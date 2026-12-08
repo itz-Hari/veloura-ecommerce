@@ -1,5 +1,7 @@
 # VELOURA - React E-commerce Storefront (Demo)
 
+Project link: https://veloura-ecommerce-five.vercel.app/
+
 A premium, responsive retail storefront built with **React + Vite**, plain CSS and **lucide-react** icons.
 It opens on the shopping homepage (never on a login screen) and covers browsing, search, filters, product
 details, wishlist, bag, auth UI, contact and newsletter forms.
